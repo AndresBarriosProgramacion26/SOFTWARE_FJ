@@ -2,6 +2,8 @@
 
 Aplicación de consola en **Python 3.11+** para gestionar reservas de salas, alquileres de equipos y asesorías. Comprueba la disponibilidad antes de confirmar una operación y calcula el importe con impuestos y descuentos.
 
+[Ver el portafolio de Andrés Barrios · Reparto y Turnos](https://github.com/AndresBarriosProgramacion26/SOFTWARE_FJ/tree/portafolio)
+
 ## Inicio rápido
 
 Con Git y Python instalados, ejecuta estos comandos en Linux o macOS.
