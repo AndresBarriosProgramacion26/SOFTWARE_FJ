@@ -1,5 +1,30 @@
-# SOFTWARE FJ
-## Sistema Integral de Gestión de Clientes, Servicios y Reservas
+# Software FJ
+
+Aplicación de consola en **Python 3.11+** para gestionar reservas de salas, alquileres de equipos y asesorías. Comprueba la disponibilidad antes de confirmar una operación y calcula el importe con impuestos y descuentos.
+
+## Inicio rápido
+
+Con Git y Python instalados, ejecuta estos comandos en Linux o macOS.
+
+```bash
+git clone https://github.com/AndresBarriosProgramacion26/SOFTWARE_FJ.git
+cd SOFTWARE_FJ
+python3 main.py
+```
+
+En Windows, usa `py -3.11 main.py` en el último paso. El programa solo utiliza la biblioteca estándar de Python.
+
+### Prueba tu primera reserva
+
+1. Registra un cliente con la opción **1** y un servicio con la **2**.
+2. Crea una reserva con la **3**. Puedes consultar los clientes y servicios con **4** y **5**.
+3. Procesa la reserva con **7**, confírmala con **8** y comprueba su estado con **6**.
+
+> Los datos de clientes, servicios y reservas se pierden al cerrar el programa. Los registros de eventos y errores se conservan en archivos.
+
+[Ver el código](./software_fj/) · [Explorar las pruebas](./tests/) · [Consultar la instalación en Windows](#6-instalación-y-ejecución)
+
+## Contexto académico
 
 - **Universidad:** Universidad Nacional Abierta y a Distancia (UNAD)
 - **Escuela:** Ciencias Básicas, Tecnología e Ingeniería (ECBTI)
