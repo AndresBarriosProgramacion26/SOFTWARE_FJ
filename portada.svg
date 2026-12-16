@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 270">
+<defs><pattern id="p" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#334367"/></pattern></defs>
+<rect width="1040" height="270" rx="20" fill="#0a1024"/><rect width="1040" height="270" fill="url(#p)"/>
+<g font-family="monospace" fill="#53f5c6"><text x="58" y="65" font-size="19" letter-spacing="4">~/ PORTAFOLIO</text>
+<text x="54" y="150" font-family="sans-serif" font-weight="bold" font-size="72" fill="#fafaff">Andrés Barrios</text>
+<text x="58" y="211" fill="#c4cafc" font-size="23">Python  /  Automatización  /  CLI</text></g>
+<g fill="none" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"><path d="M807 88l-50 47 50 47M925 88l50 47-50 47" stroke="#53f5c6"/><path d="M889 57l-46 156" stroke="#9881ff"/></g></svg>
